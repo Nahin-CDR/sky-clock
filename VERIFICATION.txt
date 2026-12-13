@@ -1,0 +1,9 @@
+SKY CLOCK — SOURCE DELIVERY
+Overall: PARTIAL — source created; Android build not verified.
+PASS (original local source): 12 XML files parsed as well-formed XML.
+PASS (original local source): bootstrap shell script syntax (bash -n).
+PASS (original local source): Bengali formatter compiled with kotlinc; 3 actual formatting assertions executed.
+NOT RUN: Android resource linking, dependency resolution, full Kotlin/Android compilation, JUnit astronomical calculation tests, lint, APK build, launcher/device checks.
+GitHub: previous integration 403 resolved; initial README commit succeeded. Source is being delivered in a subsequent commit. Verify remote branch and CI separately.
+BLOCKER: Android SDK, Gradle distribution and external dependency downloads unavailable in original source environment. Standard Gradle wrapper must be generated on Mac with bootstrap-gradle.sh.
+DECISIONS: native XML RemoteViews rather than Glance, 4x3 preferred size, min SDK 26, compile/target 35, foreground GPS with saved location and labeled Mymensingh preset, best-effort 15-minute refresh, system light/dark colors.

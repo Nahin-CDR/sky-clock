@@ -1,0 +1,30 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget_root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@drawable/bg_widget" android:padding="12dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+<LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+<TextView android:text="আকাশঘড়ি" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/text_main" android:textSize="19sp" android:textStyle="bold" android:maxLines="1"/>
+<TextView android:id="@+id/date_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="আজকের সময়" android:textColor="@color/muted" android:textSize="12sp" android:maxLines="1" android:ellipsize="end"/>
+</LinearLayout>
+<TextView android:id="@+id/refresh" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:text="↻" android:contentDescription="সময় হালনাগাদ করুন" android:textColor="@color/text_main" android:textSize="26sp"/>
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="6dp" android:orientation="horizontal">
+<LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:layout_marginEnd="6dp" android:orientation="vertical" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="6dp" android:background="@drawable/bg_solar">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="☀ ↑ সূর্যোদয়" android:textColor="@color/solar_accent" android:textSize="12sp" android:maxLines="1"/>
+<TextView android:id="@+id/sunrise" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="—" android:textColor="@color/text_main" android:textSize="19sp" android:textStyle="bold" android:maxLines="1" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="11sp" android:autoSizeMaxTextSize="19sp" android:autoSizeStepGranularity="1sp"/>
+</LinearLayout>
+<LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent"  android:orientation="vertical" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="6dp" android:background="@drawable/bg_solar">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="☀ ↓ সূর্যাস্ত" android:textColor="@color/solar_accent" android:textSize="12sp" android:maxLines="1"/>
+<TextView android:id="@+id/sunset" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="—" android:textColor="@color/text_main" android:textSize="19sp" android:textStyle="bold" android:maxLines="1" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="11sp" android:autoSizeMaxTextSize="19sp" android:autoSizeStepGranularity="1sp"/>
+</LinearLayout>
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="6dp" android:orientation="horizontal">
+<LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:layout_marginEnd="6dp" android:orientation="vertical" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="6dp" android:background="@drawable/bg_lunar">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="☾ ↑ চন্দ্রোদয়" android:textColor="@color/lunar_accent" android:textSize="12sp" android:maxLines="1"/>
+<TextView android:id="@+id/moonrise" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="—" android:textColor="@color/text_main" android:textSize="19sp" android:textStyle="bold" android:maxLines="1" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="11sp" android:autoSizeMaxTextSize="19sp" android:autoSizeStepGranularity="1sp"/>
+</LinearLayout>
+<LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent"  android:orientation="vertical" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="6dp" android:background="@drawable/bg_lunar">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="☾ ↓ চন্দ্রাস্ত" android:textColor="@color/lunar_accent" android:textSize="12sp" android:maxLines="1"/>
+<TextView android:id="@+id/moonset" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="—" android:textColor="@color/text_main" android:textSize="19sp" android:textStyle="bold" android:maxLines="1" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="11sp" android:autoSizeMaxTextSize="19sp" android:autoSizeStepGranularity="1sp"/>
+</LinearLayout>
+</LinearLayout>
+<TextView android:id="@+id/location_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:textColor="@color/muted" android:textSize="11sp" android:maxLines="1" android:ellipsize="end" android:text="অফলাইন গণনা"/>
+</LinearLayout>
